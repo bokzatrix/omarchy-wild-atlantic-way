@@ -44,7 +44,7 @@
       (sand        "#E8D5A1")   ;; warm sand
       (sun-yellow  "#F9C846")   ;; sunrise / sunshine
       ;; Additional UI colours
-      (cursor      "#FF6F00")   ;; orange‑red cursor for visibility
+      (cursor      "#C7A7D0")   ;; orange‑red cursor for visibility
       (border      "#D0D0D0")   ;; subtle borders
       (highlight   "#E0F0FF")   ;; selected line / region background
       (error       "#D32F2F")   ;; errors
